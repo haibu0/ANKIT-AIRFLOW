@@ -2,3 +2,5 @@ apache-airflow-providers-snowflake
 apache-airflow-providers-fab
 apache-airflow-providers-amazon
 openai
+apache-airflow-providers-snowflake
+google-genai
